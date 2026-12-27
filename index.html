@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Vivek DVG-AI</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest " href="manifest.json">
+    <meta name="theme-color" content="#004baf">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🤖</div>
+    <h1>Vivek DVG-AI</h1>
+    <p>AI • Education • Coding • Jobs</p>
+</header>
+
+<main>
+
+    <h2>🚀 AI Dashboard</h2>
+
+    <input type="text" id="search"
+    placeholder="Search Features...">
+
+    <div id="features" class="grid"></div>
+
+    <section id="panel" hidden>
+
+        <button id="back">⬅ Back to Dashboard</button>
+
+        <h2 id="panelTitle"></h2>
+
+        <div id="content"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>Vivek DVG-AI 🤖</h3>
+    <p>Dream Big • Learn More • Grow Higher</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+    if("service-worker" in navigator)
+{
+    navigator.service-worker.register("./service-worker.js");
+}
+</script>
+
+</body>
+</html>

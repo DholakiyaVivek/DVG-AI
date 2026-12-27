@@ -1,0 +1,185 @@
+CSS
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #020817;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: linear-gradient(
+        135deg, #00122e, #004baf
+    );
+    border-bottom: 3px solid cyan;
+    box-shadow: 0 0 25px #0077ff;
+}
+
+.logo {
+    font-size: 65px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        filter: drop-shadow(0 0 5px cyan);
+    }
+    to {
+        filter: drop-shadow(0 0 20px cyan);
+    }
+}
+
+header h1 {
+    font-size: 38px;
+    color: #ffffff;
+    text-shadow: 0 0 15px #00aaff;
+}
+
+header p {
+    margin-top: 10px;
+    color: #aeeaff;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    margin: 15px 0;
+    color: #38caff;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #008cff;
+    border-radius: 10px;
+    background: #091b35;
+    color: white;
+    font-size: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(190px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.card {
+    background: linear-gradient(
+        145deg, #07172e, #002c66
+    );
+    border: 1px solid #008cff;
+    border-radius: 16px;
+    padding: 22px 12px;
+    text-align: center;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #003c80;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 22px #00aaff;
+    border-color: cyan;
+}
+
+.card .emoji {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-size: 17px;
+}
+
+button {
+    background: #0066ff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+button:hover {
+    background: #008cff;
+}
+
+#panel {
+    background: #07172e;
+    border: 1px solid #008cff;
+    padding: 20px;
+    border-radius: 16px;
+    margin-top: 20px;
+}
+
+#content {
+    line-height: 1.7;
+}
+
+.message {
+    background: #102b50;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    white-space: pre-wrap;
+}
+
+pre {
+    background: #020817;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-x: auto;
+    color: #8cffbc;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #0066ff;
+    color: #38caff;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 15px 8px;
+    }
+
+    .card h3 {
+        font-size: 14px;
+    }
+}
